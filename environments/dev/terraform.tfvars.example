@@ -1,0 +1,9 @@
+aws_region  = "us-east-2"
+aws_profile = "midas-dev"
+
+project     = "midas"
+environment = "dev"
+
+# Optional overrides. Defaults are generated from project/environment.
+# resume_bucket_name = "midas-dev-resumes"
+# celery_queue_name  = "midas-dev-celery"
